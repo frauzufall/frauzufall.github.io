@@ -76,6 +76,12 @@ h3, .title {
 .timeline-item.exhibition .category {
     background-color: #6ff7dc;
 }
+.timeline-item.role.highlight {
+    border-color: #aeb6bf;
+}
+.timeline-item.role .category {
+    background-color: #aeb6bf;
+}
 
   .highlight {
     font-size: 200%;
