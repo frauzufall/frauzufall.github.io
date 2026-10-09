@@ -1,6 +1,20 @@
+- title: "Co-host of the [Helmholtz Quantum Conference](https://www.mdc-berlin.de/news/events/helmholtz-quantum-conference)"
+  event: "MDC-BIMSB, Berlin, July 9-10"
+  end_date: "2026-07-10"
+
+- title: "Workshop: Novel Helmholtz Imaging Tools for AI image processing along the pipeline"
+  event: "HAICON26 Workshop & Tutorial Day, Munich, with Ella Bahry, Philipp Heuser and Hans Werners"
+  end_date: "2026-06-08"
+
+- title: "Workshop: [3D Data Visualisation](https://events.hifis.net/event/3705/)"
+  event: "Helmholtz Information & Data Science Academy, Berlin, with Ella Bahry and Thomas Roßberg"
+  end_date: "2026-10-01"
+  description: "Four-day on-site workshop, Sep 28 – Oct 1. Materials: [2026](https://ida-mdc.github.io/workshop-visualization/2026-workshop/)"
+
 - title: "Workshop week: [3D Visualization](https://events.hifis.net/event/2781)"
   event: "Helmholtz Information & Data Science Academy"
   end_date: "2025-11-01"
+  description: "Materials: [2025](https://ida-mdc.github.io/workshop-visualization/2025-workshop/), [2024](https://ida-mdc.github.io/workshop-visualization/2024-workshop/), [repository](https://github.com/ida-mdc/workshop-visualization)"
 
 - title: "3D Visualization"
   event: "Helmholtz Imaging Seminar Series - [Six Main Tasks in Image Processing](https://www.helmholtz-hida.de/en/lernen-vernetzen/data-science-course-portfolio/six-main-tasks-in-image-processing/)"

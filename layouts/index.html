@@ -54,6 +54,11 @@
   {{ $timelineItems = $timelineItems | append $item }}
 {{ end }}
 
+{{/* Aggregate committee and working group roles */}}
+{{ range .Site.Data.roles }}
+  {{ $item := . | merge (dict "category" "role") }}
+  {{ $timelineItems = $timelineItems | append $item }}
+{{ end }}
 
 {{ $newTimelineItems := slice }}
 {{ range $timelineItems }}

@@ -1,7 +1,17 @@
+- title: "[Organella](https://ida-mdc.github.io/organella/)"
+  description: "Measure segmented objects in 2D or 3D, single or in batches, with a report of distributions, distances, contacts and 3D visualizations. Successor of CellSketch."
+  start_date: "2026-01-01"
+  end_date: "2026-12-31"
+
+- title: "[RadioTRAV](https://github.com/ida-mdc/radiotrav)"
+  description: "Time Resolved Autoradiography Visualization for Nuclear Radiation."
+  start_date: "2026-01-01"
+  end_date: "2026-12-31"
+
 - title: "[Pixel Patrol](https://github.com/ida-mdc/pixel-patrol)"
   description: "Scientific Image Dataset Pre-validation Tool"
   start_date: "2025-01-01"
-  end_date: "2025-12-31"
+  end_date: "present"
 
 - title: "[Album](https://gitlab.com/album-app/album)"
   description: "A decentralized distribution platform for solutions to specific scientific problems."
