@@ -82,6 +82,12 @@ h3, .title {
 .timeline-item.role .category {
     background-color: #aeb6bf;
 }
+.timeline-item.grant.highlight {
+    border-color: #82e0aa;
+}
+.timeline-item.grant .category {
+    background-color: #82e0aa;
+}
 
   .highlight {
     font-size: 200%;
@@ -119,9 +125,13 @@ h3, .title {
 }
 
 .section-title-container .portrait {
-    min-width: 230px;
-    min-height: 230px;
-    background-size: cover;
+    flex: 0 0 238px;
+    width: 238px;
+    aspect-ratio: 1 / 1;
+    align-self: flex-start;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
     margin-right: 20px;
 }
 
