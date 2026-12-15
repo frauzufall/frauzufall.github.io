@@ -1,0 +1,16 @@
+- title: "SIC - open Scientific Image Curation framework"
+  organization: "Helmholtz Metadata Collaboration (HMC) project, with DKFZ"
+  start_date: "2025-04-01"
+  end_date: "2027-03-31"
+
+- title: "[BestMeta](https://helmholtz-imaging.de/project/bestmeta/) - Behavioral Standard Metadata"
+  organization: "Helmholtz Metadata Collaboration (HMC) project, with UFZ"
+  description: "Shared metadata standards and consistent reporting for video tracking assays."
+  start_date: "2024-04-01"
+  end_date: "2026-03-31"
+
+- title: "HPC Gateway Projects"
+  organization: "With ruumi, RadioEye and OpenUC2"
+  description: "ruumi: AI model for predicting grassland biomass from multiple data sources. RadioEye: vision-language image retrieval to support radiologists diagnosing eye and orbital lesions in MRI. OpenUC2: AI and spatial biology for tissue biomarker profiling."
+  start_date: "2025-01-01"
+  end_date: "2025-12-31"

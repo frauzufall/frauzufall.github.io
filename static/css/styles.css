@@ -82,6 +82,12 @@ h3, .title {
 .timeline-item.role .category {
     background-color: #aeb6bf;
 }
+.timeline-item.grant.highlight {
+    border-color: #82e0aa;
+}
+.timeline-item.grant .category {
+    background-color: #82e0aa;
+}
 
   .highlight {
     font-size: 200%;

@@ -60,6 +60,12 @@
   {{ $timelineItems = $timelineItems | append $item }}
 {{ end }}
 
+{{/* Aggregate awarded funding projects */}}
+{{ range .Site.Data.funding }}
+  {{ $item := . | merge (dict "category" "grant") }}
+  {{ $timelineItems = $timelineItems | append $item }}
+{{ end }}
+
 {{ $newTimelineItems := slice }}
 {{ range $timelineItems }}
   {{ $item := . }}
